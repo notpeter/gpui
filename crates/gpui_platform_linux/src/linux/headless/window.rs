@@ -60,6 +60,7 @@ impl HeadlessWindow {
 }
 
 impl PlatformWindow for HeadlessWindow {
+    #[cfg(any(target_os = "linux", target_os = "freebsd"))]
     fn request_decorations(&self, _decorations: gpui::WindowDecorations) {}
 
     gpui::if_x11! {

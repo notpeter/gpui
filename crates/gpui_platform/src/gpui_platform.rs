@@ -28,7 +28,7 @@ pub fn headless() -> gpui::Application {
 /// display server. Set another initial mode with [`gpui::Application::with_windowing`], and
 /// switch later with [`gpui::App::request_windowing`].
 #[cfg(all(
-    any(target_os = "linux", target_os = "freebsd"),
+    any(target_os = "linux", target_os = "freebsd", target_os = "illumos"),
     not(target_env = "ohos")
 ))]
 pub fn linux(allowed_modes: gpui::WindowingModes) -> gpui::Application {
@@ -69,7 +69,7 @@ pub fn current_platform(headless: bool) -> Rc<dyn Platform> {
                 .expect("failed to initialize Windows platform"),
         ),
         all(
-            any(target_os = "linux", target_os = "freebsd"),
+            any(target_os = "linux", target_os = "freebsd", target_os = "illumos"),
             not(target_env = "ohos")
         ) => gpui_platform_linux::current_platform(headless),
         target_family = "wasm" => {

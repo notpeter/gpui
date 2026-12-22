@@ -54,7 +54,7 @@ x11 = [
 ]
 
 
-[target.'cfg(any(target_os = "linux", target_os = "freebsd"))'.dependencies]
+[target.'cfg(any(target_os = "linux", target_os = "freebsd", target_os = "illumos"))'.dependencies]
 accesskit.workspace = true
 accesskit_unix = { workspace = true, optional = true }
 anyhow.workspace = true
@@ -128,6 +128,6 @@ xim = { git = "https://github.com/zed-industries/xim-rs.git", rev = "16f35a2c881
     "x11rb-client",
 ], package = "zed-xim", version = "0.4.0-zed", optional = true }
 
-[target.'cfg(any(target_os = "linux", target_os = "freebsd"))'.dev-dependencies]
+[target.'cfg(any(target_os = "linux", target_os = "freebsd", target_os = "illumos"))'.dev-dependencies]
 async-io.workspace = true
 gpui = { workspace = true, features = ["test-support"] }

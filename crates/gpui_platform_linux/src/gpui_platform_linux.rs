@@ -1,4 +1,4 @@
-#![cfg(any(target_os = "linux", target_os = "freebsd"))]
+#![cfg(any(target_os = "linux", target_os = "freebsd", target_os = "illumos"))]
 #![doc = include_str!("../README.md")]
 
 mod linux;
