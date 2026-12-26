@@ -496,8 +496,8 @@ impl MissingGlyphCallbackSlot {
 /// Defines when the application should automatically quit.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Default)]
 pub enum QuitMode {
-    /// Follow the platform's convention: [`QuitMode::LastWindowClosed`] on Windows, Linux and
-    /// FreeBSD, and [`QuitMode::Explicit`] on macOS, iOS and the web.
+    /// Follow the platform's convention: [`QuitMode::LastWindowClosed`] on Windows, Linux,
+    /// FreeBSD and illumos, and [`QuitMode::Explicit`] on macOS, iOS and the web.
     #[default]
     Default,
     /// Quit automatically when the last window is closed.

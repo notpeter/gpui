@@ -106,7 +106,7 @@ criterion.workspace = true
 # share dev-dependencies and must not build with it.
 gpui_platform = { workspace = true, features = ["headless-renderer", "text-system"] }
 
-[target.'cfg(any(target_os = "macos", target_os = "windows", target_os = "linux", target_os = "freebsd"))'.dev-dependencies]
+[target.'cfg(any(target_os = "macos", target_os = "windows", target_os = "linux", target_os = "freebsd", target_os = "illumos"))'.dev-dependencies]
 async-io.workspace = true
 async-process.workspace = true
 futures.workspace = true
